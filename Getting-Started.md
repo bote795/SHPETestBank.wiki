@@ -1,8 +1,11 @@
-Postgre SQL (Heroku doesn't support sqlit3)
-cucumber (cucumber testing)
-rspec (rspec testing)
-heroku (setting up a heroku app)
-
+[Ruby 2.1.5](https://www.ruby-lang.org/en/documentation/installation/) (Stable across most platforms and gems)   
+[SourceTree](http://www.sourcetreeapp.com/) (Version Control for Mac or Windows)   
+[GitFlow](https://github.com/nvie/gitflow/wiki/Installation) (Version Control for Linux or Ubuntu)   
+[Postgre SQL](https://devcenter.heroku.com/articles/heroku-postgresql#local-setup) (Heroku doesn't support sqlit3)   
+[cucumber] (https://github.com/cucumber/cucumber-rails) (cucumber testing)   
+[rspec] (https://github.com/rspec/rspec-rails) (rspec testing)    
+[heroku] (https://github.com/jonibatista/ballin-brain/wiki/Heroku) (setting up a heroku app)
+[setting up cucumber and rspec](http://yankist.com/blog/2012/11/14/setting-up-rspec-and-cucumber/)
 ### Setup Environment in Windows
 1. [RailsInstaller](http://railsinstaller.org/en)
 
@@ -60,6 +63,13 @@ or
 ```
 bundle install
 rails generate rspec:install
+rails g cucumber:install
+rails generate cucumber_rails_training_wheels:install
 rake db:migrate
 rails server
 ```  
+when creating cucumber scaffolds 
+```
+rails generate cucumber_rails_training_wheels:feature post title:string body:text number:integer published:boolean
+rails generate scaffold post title:string body:text number:integer published:boolean
+```
