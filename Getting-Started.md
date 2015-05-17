@@ -4,7 +4,7 @@
 [Postgre SQL](https://devcenter.heroku.com/articles/heroku-postgresql#local-setup) (Heroku doesn't support sqlit3)   
 [cucumber] (https://github.com/cucumber/cucumber-rails) (cucumber testing)   
 [rspec] (https://github.com/rspec/rspec-rails) (rspec testing)    
-[heroku] (https://github.com/jonibatista/ballin-brain/wiki/Heroku) (setting up a heroku app)
+[heroku] (https://github.com/jonibatista/ballin-brain/wiki/Heroku) (setting up a heroku app)  
 [setting up cucumber and rspec](http://yankist.com/blog/2012/11/14/setting-up-rspec-and-cucumber/)
 ### Setup Environment in Windows
 1. [RailsInstaller](http://railsinstaller.org/en)
