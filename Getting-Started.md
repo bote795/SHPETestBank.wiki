@@ -65,6 +65,7 @@ bundle install
 rails generate rspec:install
 rails g cucumber:install
 rails generate cucumber_rails_training_wheels:install
+rails generate devise:install
 rake db:migrate
 RAILS_ENV=test rake db:migrate
 rails server
