@@ -75,3 +75,8 @@ when creating cucumber scaffolds
 rails generate cucumber_rails_training_wheels:feature post title:string body:text number:integer published:boolean
 rails generate scaffold post title:string body:text number:integer published:boolean
 ```
+9.[Create a new feature branch](https://github.com/nvie/gitflow/wiki/Command-Line-Arguments)
+```
+git flow feature start[-F]<name>[<base>]
+git flow feature finish[-Fkr]
+```   
