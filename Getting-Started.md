@@ -35,9 +35,7 @@ gem install rails
 gem install cucumber
 gem install rspec-rails
 sudo apt-get install -y nodejs
-```
-
-
+```  
 4. [Set up PostgreSQL](https://gorails.com/setup/ubuntu/14.10)     
 ```no-highlight   
 sudo sh -c "echo 'deb http://apt.postgresql.org/pub/repos/apt/ precise-pgdg main' > /etc/apt/sources.list.d/pgdg.list"
@@ -54,18 +52,23 @@ alter user chris superuser;
 create database my_database_development;
 \q
 ```
+
 5.[Clone the repository in desire location](https://help.github.com/articles/generating-ssh-keys/#platform-linux)    
 `git clone https://github.com/josejlm2/MHMR-TroubleshooterSystem.git`    
 or    
 `git@github.com:josejlm2/MHMR-TroubleshooterSystem.git`  
-  
-6.Inside the repository, set up the project    
+
+6. When First setting Up Repo (Only for Creator of repo)
 ```
-bundle install
 rails generate rspec:install
 rails g cucumber:install
 rails generate cucumber_rails_training_wheels:install
 rails generate devise:install
+```
+  
+7.Inside the repository, set up the project    
+```
+bundle install
 rake db:migrate
 RAILS_ENV=test rake db:migrate
 rails server
@@ -75,7 +78,8 @@ when creating cucumber scaffolds
 rails generate cucumber_rails_training_wheels:feature post title:string body:text number:integer published:boolean
 rails generate scaffold post title:string body:text number:integer published:boolean
 ```
-9.[Create a new feature branch](https://github.com/nvie/gitflow/wiki/Command-Line-Arguments)
+
+8.[Create a new feature branch](https://github.com/nvie/gitflow/wiki/Command-Line-Arguments)
 ```
 git flow feature start[-F]<name>[<base>]
 git flow feature finish[-Fkr]
