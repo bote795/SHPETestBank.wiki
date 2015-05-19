@@ -5,7 +5,8 @@
 [cucumber] (https://github.com/cucumber/cucumber-rails) (cucumber testing)   
 [rspec] (https://github.com/rspec/rspec-rails) (rspec testing)    
 [heroku] (https://github.com/jonibatista/ballin-brain/wiki/Heroku) (setting up a heroku app)  
-[setting up cucumber and rspec](http://yankist.com/blog/2012/11/14/setting-up-rspec-and-cucumber/)
+[setting up cucumber and rspec](http://yankist.com/blog/2012/11/14/setting-up-rspec-and-cucumber/)  
+[bootsrap] (https://github.com/seyhunak/twitter-bootstrap-rails)
 ### Setup Environment in Windows
 1. [RailsInstaller](http://railsinstaller.org/en)
 
