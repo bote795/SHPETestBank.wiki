@@ -1,1 +1,1 @@
-Javascript for sorting List.js
+Javascript for sorting [List.js] (http://www.listjs.com/)
